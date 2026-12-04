@@ -11,8 +11,7 @@ References
     method. Journal of Computational Physics, 48(3), 387-411.
     https://doi.org/10.1016/0021-9991(82)90058-4
 
-The pressure-based CVFEM formulation follows [1] and the derivation in
-cavity_report.pdf. Each bilinear quadrilateral contributes to four
+The pressure-based CVFEM formulation follows [1]. Each bilinear quadrilateral contributes to four
 node-centered sub-control volumes. Pressure and both velocity components
 are solved together. The separate passive-scalar solve uses backward Euler,
 donor-cell advection with the accepted face mass flux, and thermal diffusion.
